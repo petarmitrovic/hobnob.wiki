@@ -10,4 +10,4 @@ The Hobnob is being developed leveraging the Ports & Adapters architecture (aka 
 * Identity and access management
 * Security
 
-![The diagram](https://lh3.googleusercontent.com/aTAjtJND6z6QWtOPyLzF2abOhZF4rOv_wcnVVx3oQbICFKtKW3lkLneWUutAujuN9NRQl8S4XSN4Uw=w2880-h1446)
+![](https://drive.google.com/file/d/1O1NRFVMCsYRq6W_JKq37ZTI2gfrmCWwa/view?usp=sharing)
